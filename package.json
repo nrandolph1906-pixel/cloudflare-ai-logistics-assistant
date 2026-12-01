@@ -1,0 +1,14 @@
+
+{
+  "name": "cloudflare-ai-logistics-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered logistics exception management and operational decision support.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

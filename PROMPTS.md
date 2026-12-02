@@ -89,3 +89,38 @@ Full historical conversation preservation remains pending.
 
 Never include credentials, API tokens, confidential employer
 information or real customer data.
+
+
+## Development Checkpoints 005-006
+
+Date: December 1, 2026
+
+AI-assisted implementation record (summary):
+
+- Implemented native Workers AI integration using env.AI.run().
+- Restricted initial analysis to synthetic scenario SYN-001.
+- Requested structured JSON assessments.
+- Preserved the model instructions and schema in src/analyze.js.
+- Used Llama 3.3 70B FP8 Fast, temperature 0.2,
+  maximum output 2048 tokens, and non-streaming inference.
+- Investigated HTTP 502 failures using diagnostic logging
+  and an isolated local development port.
+- Earlier failure root cause remains unresolved.
+- Successfully validated native inference with HTTP 200.
+- Refined instructions to require meaningful operational
+  impact, escalation and stakeholder communication.
+- Expanded automated testing to 17 passing tests.
+
+Live refinement returned HTTP 200 with improved content.
+
+Remaining limitation:
+The model may imply unconfirmed actions are underway.
+Human review remains mandatory.
+
+This entry summarizes AI-assisted development.
+The exact implemented system instructions and scenario
+are retained in version-controlled source.
+Complete historical prompt transcription remains pending.
+
+Next phase: D1 persistent case storage.
+Public deployment remains pending.

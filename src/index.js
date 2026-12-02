@@ -1,7 +1,12 @@
+import { analyze } from "./analyze.js";
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === "/api/analyze") {
+      return analyze(request, env);
+    }
 
     if (
       request.method === "GET" &&
@@ -13,9 +18,9 @@ export default {
         version: "0.1.0",
         environment: "development",
         worker: "reachable",
-        developmentStage: "bootstrap",
+        developmentStage: "ai-integration",
         capabilities: {
-          workersAI: "pending",
+          workersAI: env?.AI ? "binding-present" : "pending",
           persistentStorage: "pending",
           chatInterface: "pending"
         }

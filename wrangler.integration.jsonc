@@ -1,0 +1,27 @@
+{
+  // LOCAL INTEGRATION TEST ONLY. Do not deploy.
+  "name": "cloudflare-ai-logistics-assistant-integration",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": true
+  },
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "logistics-exception-db-local",
+      "database_id": "00000000-0000-4000-8000-000000000001",
+      "migrations_dir": "migrations",
+      "remote": false
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logistics Operations Assistant</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">AI OPERATIONS PORTFOLIO</div>
+    <h1>Logistics Operations Assistant</h1>
+    <p>Intelligent exception management and operational decision support</p>
+    <span class="tag">SYNTHETIC DEMONSTRATION</span>
+  </header>
+
+  <main>
+    <section class="metrics" aria-label="Recent case statistics">
+      <article>
+        <span>Open</span>
+        <strong id="openCount">0</strong>
+      </article>
+      <article>
+        <span>Investigating</span>
+        <strong id="investigatingCount">0</strong>
+      </article>
+      <article>
+        <span>Resolved</span>
+        <strong id="resolvedCount">0</strong>
+      </article>
+    </section>
+    <p class="muted">Statistics for up to 50 most recent cases.</p>
+
+    <div class="workspace">
+      <aside class="panel">
+        <div class="panel-heading">
+          <h2>Case history</h2>
+          <button id="refresh" class="secondary">Refresh</button>
+        </div>
+        <div id="caseList"></div>
+      </aside>
+
+      <section class="panel">
+        <h2>Operations assistant</h2>
+
+        <div id="conversation" role="log" aria-live="polite">
+          <p class="message">
+            Welcome. Select or enter a supported synthetic
+            logistics scenario to begin.
+          </p>
+        </div>
+
+        <div class="scenario">
+          <strong>SYN-001 - Delayed network equipment</strong>
+          <p>
+            40 network switches are delayed. Installation is
+            scheduled for tomorrow. The revised ETA is unknown.
+          </p>
+          <button id="analyze">Analyze and create case</button>
+        </div>
+
+        <form id="chatForm">
+          <label for="chatInput">Assistant command</label>
+          <div class="composer">
+            <input id="chatInput" maxlength="100"
+              autocomplete="off"
+              placeholder="Analyze SYN-001">
+            <button type="submit">Send</button>
+          </div>
+          <small>
+            Supported commands: analyze SYN-001, list cases,
+            investigate, resolve, help.
+          </small>
+        </form>
+      </section>
+
+      <section class="panel detail">
+        <div class="panel-heading">
+          <h2>Exception assessment</h2>
+          <span id="caseStatus" class="tag">NO CASE</span>
+        </div>
+
+        <div id="assessment">
+          <p class="muted">Create or select a case to view its assessment.</p>
+        </div>
+
+        <div class="actions">
+          <button id="investigate" disabled>Begin investigation</button>
+          <button id="resolve" class="secondary" disabled>Resolve case</button>
+        </div>
+
+        <h3>Case activity</h3>
+        <div id="history" class="muted">No case selected.</div>
+      </section>
+    </div>
+
+    <p id="notice" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    Independent portfolio project.
+    Fictional data only. AI recommendations require human review.
+    No external operational actions are executed.
+  </footer>
+</body>
+</html>

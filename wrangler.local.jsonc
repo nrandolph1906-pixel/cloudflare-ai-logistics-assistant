@@ -1,0 +1,17 @@
+{
+  // LOCAL DEVELOPMENT ONLY. Do not deploy.
+  "name": "cloudflare-ai-logistics-assistant-local",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "logistics-exception-db-local",
+      "database_id": "00000000-0000-4000-8000-000000000001",
+      "migrations_dir": "migrations",
+      "remote": false
+    }
+  ]
+}

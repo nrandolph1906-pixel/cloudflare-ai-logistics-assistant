@@ -124,3 +124,34 @@ Complete historical prompt transcription remains pending.
 
 Next phase: D1 persistent case storage.
 Public deployment remains pending.
+
+
+## Development Checkpoints 007-009
+
+Date: December 1, 2026
+
+AI-assisted development summary:
+
+- Designed and implemented local D1 database migrations.
+- Established cases and case_events tables.
+- Implemented case creation, retrieval and status updates.
+- Used parameterized SQL and atomic database batches.
+- Added revision-based concurrent update protection.
+- Validated transaction rollback and case lifecycle.
+- Expanded automated regression testing to 27 tests.
+- Validated persistence using separate Node.js processes
+  and Wrangler's local D1 implementation.
+- Used simulated AI during database persistence testing.
+
+Automation source:
+scripts/validate-d1-local.mjs
+
+Limitations:
+Remote D1 and combined live AI/database integration
+remain unvalidated.
+Authentication and deployment safeguards remain pending.
+
+This is a summarized AI development record.
+Full historical prompt transcription remains pending.
+
+Next phase: Conversational user interface.
